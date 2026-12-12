@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+html { background: #FFFFFF; }
+body { font-family: 'Outfit', system-ui, sans-serif; color: #2A1D12; overflow-x: hidden; }
+.link-u { position: relative; }
+.link-u::after { content: ''; position: absolute; left: 0; right: 0; bottom: -3px; height: 2px; background: #2A1D12; transform: scaleX(0); transform-origin: left; transition: transform .35s; }
+.link-u:hover::after { transform: scaleX(1); }
+.cue { transform-origin: top; animation: cue 1.8s ease-in-out infinite; }
+@keyframes cue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+a:focus-visible, button:focus-visible { outline: 3px solid #2A1D12; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .cue { animation: none; } }
